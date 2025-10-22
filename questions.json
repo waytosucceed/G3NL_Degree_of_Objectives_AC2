@@ -1,0 +1,122 @@
+[
+  {
+    "questionNo": "Q1.",
+    "question": "Which word is a positive form of an adjective?",
+    "options": ["kind", "kinder", "kindest"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q2.",
+    "question": "Which sentence uses a comparative adjective?",
+    "options": ["I have a happy dog.", "My dog is happier than yours.", "That dog is the happiest."],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q3.",
+    "question": "Choose the superlative form of the adjective “small.”",
+    "options": ["smaller", "smallest", "small"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q4.",
+    "question": "Which sentence has a positive adjective?",
+    "options": ["This flower is the prettiest.", "This flower is prettier than that one.", "The flower is pretty."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q5.",
+    "question": "What is the comparative form of \"bright\"?",
+    "options": ["brightest", "bright", "brighter"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q6.",
+    "question": "Which sentence has a superlative adjective?",
+    "options": ["I am stronger now.", "I am strong.", "I am the strongest in class."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q7.",
+    "question": "What is the positive form of “faster”?",
+    "options": ["fast", "fastest", "more fast"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q8.",
+    "question": "Choose the comparative form of \"cold\".",
+    "options": ["coldest", "colder", "cold"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q9.",
+    "question": "Which word is a superlative adjective?",
+    "options": ["smarter", "smart", "smartest"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q10.",
+    "question": "Which sentence uses a superlative adjective?",
+    "options": ["The rabbit is fast.", "The rabbit is faster than the cat.", "The rabbit is the fastest of all."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q11.",
+    "question": "Fill in the blank:<br> \"My house is ______ than yours.\"",
+    "options": ["Tall", "Taller", "Tallest"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q12.",
+    "question": "Fill in the blank:<br> \"This is the ______ dog I have ever seen!\"",
+    "options": ["Cutest", "Cuter", "Cute"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q13.",
+    "question": "Which word completes the sentence:<br> \"This is the ___ book I have read.\"",
+    "options": ["more exciting", "exciting", "most exciting"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q14.",
+    "question": "Fill in the blank: <br>\"He is the ______ player on the team.\"",
+    "options": ["Good", "Better", "Best"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q15.",
+    "question": "Fill in the blank:<br> \"She is ______ than her brother.\"",
+    "options": ["Smart", "Smarter", "Smartest"],
+    "correct": 1
+  },
+  {
+    "questionNo": "Q16.",
+    "question": "Choose the sentence with a superlative adjective.",
+    "options": ["The red apple is sweet.", "This apple is sweeter than that one.", "This is the sweetest apple of all."],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q17.",
+    "question": "Which is the positive form of “bigger”?",
+    "options": ["big", "biggest", "more big"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q18.",
+    "question": "Find the adjective that compares: <br>\"The red apple is sweeter than the green apple.\"",
+    "options": ["Green", "Red", "Sweeter"],
+    "correct": 2
+  },
+  {
+    "questionNo": "Q19.",
+    "question": "Which form is used to describe one thing only without comparing?",
+    "options": ["positive", "comparative", "superlative"],
+    "correct": 0
+  },
+  {
+    "questionNo": "Q20.",
+    "question": "What is the comparative form of “funny”?",
+    "options": ["funny", "funnier", "funniest"],
+    "correct": 1
+  }
+]
